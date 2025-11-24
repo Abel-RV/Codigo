@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MySoothe" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">@color/status_bar_color</item>
+        <!--
+            android:windowLightStatusBar solo se puede usar si defines manualmente
+            el modo claro/oscuro. En Compose, el tema se gestiona en código.
+            Por ahora, lo eliminamos para evitar errores.
+        -->
+    </style>
+</resources>

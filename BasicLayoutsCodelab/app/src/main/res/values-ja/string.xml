@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">マイスーズ</string>
+    <string name="favorite_collections">お気に入りのコレクション</string>
+    <string name="align_your_body">体を整える</string>
+    <string name="ab1_inversions">逆転のポーズ</string>
+    <string name="ab3_stretching">ストレッチ</string>
+    <string name="ab6_pre_natal_yoga">マタニティヨガ</string>
+    <string name="fc1_short_mantras">短いマントラ</string>
+    <string name="fc2_nature_meditations">自然の瞑想</string>
+    <string name="fc3_stress_and_anxiety">ストレスと不安</string>
+    <string name="fc4_self_massage">セルフマッサージ</string>
+    <string name="fc5_overwhelmed">圧倒されたとき</string>
+    <string name="fc6_nightly_wind_down">夜のリラックス</string>
+    <string name="cd_fab_start">開始</string>
+    <string name="bottom_navigation_home">ホーム</string>
+    <string name="bottom_navigation_profile">プロフィール</string>
+    <string name="placeholder_search">検索</string>
+</resources>
